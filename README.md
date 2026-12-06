@@ -34,8 +34,8 @@
 
 1. 確認瀏覽器已安裝 [Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/) 擴充功能。
    > **Chrome 用戶注意**：若為新安裝的擴充功能，請至 `chrome://extensions/` 開啟該擴充功能詳細資訊中的「**允許使用者腳本（Allow User Scripts）**」。
-2. 點擊下方連結一鍵安裝腳本：
-   - **[點此從 GitHub Raw 安裝](https://raw.githubusercontent.com/cowcfj/google-keep-ime-fix/main/google-keep-ime-fix.user.js)**
+2. 前往 Greasy Fork 一鍵安裝腳本：
+   - **[點此從 Greasy Fork 安裝](https://greasyfork.org/zh-TW/scripts/609373-google-keep-full-width-punctuation-fix)**
 3. 重新整理已開啟的 [Google Keep](https://keep.google.com/) 分頁即可生效。
 
 ## 授權條款
